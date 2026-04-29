@@ -1,0 +1,4 @@
+[console_scripts]
+mission_manager = cleaning_robot.mission_manager:main
+safety_node = cleaning_robot.safety_node:main
+tf_republisher = cleaning_robot.tf_republisher:main

@@ -13,14 +13,21 @@
 
 ## Компоненты
 
-- **URDF-модель**: Робот с колесами, лидаром.
-- **Мир Gazebo**: Комната с препятствиями.
+- **URDF-модель**: Робот с колесами, лидаром и дифференциальным приводом.
+- **Мир Gazebo**: Комната с препятствиями и стенами для проверки паттерна движения.
 - **Узлы ROS**:
-  - mission_manager: Управляет движением.
+  - mission_manager: Управляет движением и разворотами.
   - safety_node: Защита от столкновений.
   - robot_state_publisher: Публикует TF.
   - ros_gz_bridge: Мост между Gazebo и ROS.
-  - slam_toolbox: Строит карту.
+  - slam_toolbox: Строит карту и задаёт глобальную опору для ориентирования.
+
+## Как используется SLAM
+
+- `slam_toolbox` публикует карту `/map` и TF `map -> base_link`.
+- `mission_manager` теперь использует SLAM-позицию для выравнивания на ближайшие кардинальные направления (0°, 90°, 180°, 270°).
+- Это помогает роботу точнее выполнять развороты и дольше держаться сетки движения.
+- Если карта ещё не построена, узел работает по прежней локальной логике с лидарами.
 
 ## Установка и запуск
 
@@ -53,42 +60,13 @@ rviz2
 
 ## Файлы проекта
 
-- package.xml: Метаинформация
-- setup.py: Entrypoints
-- urdf/cleaning_robot.urdf: Модель робота
-- worlds/cleaning_world.sdf: Мир Gazebo
-- launch/ignition_simulation.launch.py: Запуск
-- cleaning_robot/mission_manager.py: Логика движения
-- cleaning_robot/safety_node.py: Безопасность
-│   ├── ignition_simulation.launch.py    # Главный launch-файл
-│   ├── simulation_old.launch.py         # Старая версия (не используется)
-│   └── simulation.launch.py
-│
-├── cleaning_robot/
-│   ├── __init__.py
-│   ├── mission_manager.py               # Основная логика поведения (ГЛАВНЫЙ)
-│   ├── safety_node.py                   # Защита от столкновений
-│   ├── robot_state_publisher.py         # (используется из ROS2 пакета)
-│   ├── odometry_publisher.py            # Дополнительная одометрия (опционально)
-│   ├── world_publisher.py               # Публикация мира
-│   ├── mock_scan_publisher.py           # Заглушка лидара (для тестирования)
-│   ├── diff_drive_controller.py         # DiffDrive контроллер
-│   └── webots_controller.py             # Старый контроллер для Webots
-│
-├── controllers/
-│   ├── __init__.py
-│   ├── diff_drive_controller/
-│   │   └── __init__.py
-│   └── ros2/
-│       └── ros2.py                      # ROS контроллер для Webots (старый)
-│
-├── resource/
-│   └── cleaning_robot                   # Ресурс пакета
-│
-└── test/
-    ├── test_copyright.py
-    ├── test_flake8.py
-    └── test_pep257.py
+- `package.xml`: Метаинформация пакета
+- `setup.py`: Конфигурация entry points
+- `urdf/cleaning_robot.urdf`: Модель робота
+- `worlds/cleaning_world.sdf`: Мир Gazebo
+- `launch/ignition_simulation.launch.py`: Главный launch-файл
+- `cleaning_robot/mission_manager.py`: Логика движения
+- `cleaning_robot/safety_node.py`: Защита от столкновений
 ```
 
 ---
@@ -132,6 +110,7 @@ rviz2
 colcon build --packages-select cleaning_robot
 
 # Запуск симуляции
+source install/setup.bash
 ros2 launch cleaning_robot ignition_simulation.launch.py
 
 # Активация SLAM

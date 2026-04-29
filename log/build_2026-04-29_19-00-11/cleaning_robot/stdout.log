@@ -1,0 +1,31 @@
+running egg_info
+writing build/cleaning_robot/cleaning_robot.egg-info/PKG-INFO
+writing dependency_links to build/cleaning_robot/cleaning_robot.egg-info/dependency_links.txt
+writing entry points to build/cleaning_robot/cleaning_robot.egg-info/entry_points.txt
+writing requirements to build/cleaning_robot/cleaning_robot.egg-info/requires.txt
+writing top-level names to build/cleaning_robot/cleaning_robot.egg-info/top_level.txt
+reading manifest file 'build/cleaning_robot/cleaning_robot.egg-info/SOURCES.txt'
+writing manifest file 'build/cleaning_robot/cleaning_robot.egg-info/SOURCES.txt'
+running build
+running build_py
+copying cleaning_robot/mission_manager.py -> /home/dmflow/ros2_ws/src/cleaning_robot/build/cleaning_robot/build/lib/cleaning_robot
+copying cleaning_robot/tf_republisher.py -> /home/dmflow/ros2_ws/src/cleaning_robot/build/cleaning_robot/build/lib/cleaning_robot
+copying cleaning_robot/safety_node.py -> /home/dmflow/ros2_ws/src/cleaning_robot/build/cleaning_robot/build/lib/cleaning_robot
+running install
+running install_lib
+copying /home/dmflow/ros2_ws/src/cleaning_robot/build/cleaning_robot/build/lib/cleaning_robot/mission_manager.py -> /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/lib/python3.12/site-packages/cleaning_robot
+copying /home/dmflow/ros2_ws/src/cleaning_robot/build/cleaning_robot/build/lib/cleaning_robot/tf_republisher.py -> /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/lib/python3.12/site-packages/cleaning_robot
+copying /home/dmflow/ros2_ws/src/cleaning_robot/build/cleaning_robot/build/lib/cleaning_robot/safety_node.py -> /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/lib/python3.12/site-packages/cleaning_robot
+byte-compiling /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/lib/python3.12/site-packages/cleaning_robot/mission_manager.py to mission_manager.cpython-312.pyc
+byte-compiling /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/lib/python3.12/site-packages/cleaning_robot/tf_republisher.py to tf_republisher.cpython-312.pyc
+byte-compiling /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/lib/python3.12/site-packages/cleaning_robot/safety_node.py to safety_node.cpython-312.pyc
+running install_data
+copying launch/ignition_simulation.launch.py -> /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/share/cleaning_robot/launch
+running install_egg_info
+removing '/home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/lib/python3.12/site-packages/cleaning_robot-0.0.1-py3.12.egg-info' (and everything under it)
+Copying build/cleaning_robot/cleaning_robot.egg-info to /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/lib/python3.12/site-packages/cleaning_robot-0.0.1-py3.12.egg-info
+running install_scripts
+Installing mission_manager script to /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/lib/cleaning_robot
+Installing safety_node script to /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/lib/cleaning_robot
+Installing tf_republisher script to /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/lib/cleaning_robot
+writing list of installed files to '/home/dmflow/ros2_ws/src/cleaning_robot/build/cleaning_robot/install.log'

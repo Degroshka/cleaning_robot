@@ -1,0 +1,36 @@
+[1.426s] Invoking command in '/home/dmflow/ros2_ws/src/cleaning_robot': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/dmflow/ros2_ws/src/cleaning_robot/build/cleaning_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/cleaning_robot build --build-base /home/dmflow/ros2_ws/src/cleaning_robot/build/cleaning_robot/build install --record /home/dmflow/ros2_ws/src/cleaning_robot/build/cleaning_robot/install.log --single-version-externally-managed install_data
+[1.903s] running egg_info
+[1.904s] creating build/cleaning_robot/cleaning_robot.egg-info
+[1.944s] writing build/cleaning_robot/cleaning_robot.egg-info/PKG-INFO
+[1.944s] writing dependency_links to build/cleaning_robot/cleaning_robot.egg-info/dependency_links.txt
+[1.944s] writing entry points to build/cleaning_robot/cleaning_robot.egg-info/entry_points.txt
+[1.944s] writing requirements to build/cleaning_robot/cleaning_robot.egg-info/requires.txt
+[1.945s] writing top-level names to build/cleaning_robot/cleaning_robot.egg-info/top_level.txt
+[1.945s] writing manifest file 'build/cleaning_robot/cleaning_robot.egg-info/SOURCES.txt'
+[2.020s] reading manifest file 'build/cleaning_robot/cleaning_robot.egg-info/SOURCES.txt'
+[2.021s] writing manifest file 'build/cleaning_robot/cleaning_robot.egg-info/SOURCES.txt'
+[2.022s] running build
+[2.022s] running build_py
+[2.022s] running install
+[2.032s] running install_lib
+[2.069s] warning: install_lib: '/home/dmflow/ros2_ws/src/cleaning_robot/build/cleaning_robot/build/lib' does not exist -- no Python modules to install
+[2.069s] 
+[2.069s] running install_data
+[2.069s] creating /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/share/ament_index
+[2.069s] creating /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/share/ament_index/resource_index
+[2.069s] creating /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/share/ament_index/resource_index/packages
+[2.069s] copying resource/cleaning_robot -> /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/share/ament_index/resource_index/packages
+[2.070s] copying package.xml -> /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/share/cleaning_robot
+[2.070s] creating /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/share/cleaning_robot/launch
+[2.070s] copying launch/ignition_simulation.launch.py -> /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/share/cleaning_robot/launch
+[2.070s] creating /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/share/cleaning_robot/urdf
+[2.070s] copying urdf/cleaning_robot.urdf -> /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/share/cleaning_robot/urdf
+[2.070s] creating /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/share/cleaning_robot/worlds
+[2.070s] copying worlds/cleaning_world.sdf -> /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/share/cleaning_robot/worlds
+[2.070s] running install_egg_info
+[2.109s] Copying build/cleaning_robot/cleaning_robot.egg-info to /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/lib/python3.12/site-packages/cleaning_robot-0.0.1-py3.12.egg-info
+[2.110s] running install_scripts
+[2.347s] Installing mission_manager script to /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/lib/cleaning_robot
+[2.347s] Installing safety_node script to /home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/lib/cleaning_robot
+[2.348s] writing list of installed files to '/home/dmflow/ros2_ws/src/cleaning_robot/build/cleaning_robot/install.log'
+[2.387s] Invoked command in '/home/dmflow/ros2_ws/src/cleaning_robot' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/dmflow/ros2_ws/src/cleaning_robot/build/cleaning_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dmflow/ros2_ws/src/cleaning_robot/install/cleaning_robot/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/cleaning_robot build --build-base /home/dmflow/ros2_ws/src/cleaning_robot/build/cleaning_robot/build install --record /home/dmflow/ros2_ws/src/cleaning_robot/build/cleaning_robot/install.log --single-version-externally-managed install_data
